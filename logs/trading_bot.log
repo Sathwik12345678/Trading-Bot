@@ -1,0 +1,188 @@
+2026-07-01 12:48:20 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 12:48:20 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 12:48:20 | INFO     | bot.client | Testing Binance Futures API connection.
+2026-07-01 12:48:21 | INFO     | bot.client | Connection successful.
+2026-07-01 12:51:38 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 12:51:39 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 12:51:39 | INFO     | bot.orders | ============================================================
+2026-07-01 12:51:39 | INFO     | bot.orders | NEW ORDER REQUEST
+2026-07-01 12:51:39 | INFO     | bot.orders | Symbol      : BTCUSDT
+2026-07-01 12:51:39 | INFO     | bot.orders | Side        : BUY
+2026-07-01 12:51:39 | INFO     | bot.orders | Order Type  : MARKET
+2026-07-01 12:51:39 | INFO     | bot.orders | Quantity    : 0.001
+2026-07-01 12:51:39 | ERROR    | bot.orders | Binance API Error
+Traceback (most recent call last):
+  File "D:\trading_bot\bot\orders.py", line 79, in place_order
+    response = self.client.futures_create_order(**params)
+  File "D:\trading_bot\venv\Lib\site-packages\binance\client.py", line 7948, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+          ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\trading_bot\venv\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\trading_bot\venv\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+          ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\trading_bot\venv\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+2026-07-01 14:51:12 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 14:51:13 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 14:51:13 | INFO     | bot.orders | ============================================================
+2026-07-01 14:51:13 | INFO     | bot.orders | NEW ORDER REQUEST
+2026-07-01 14:51:13 | INFO     | bot.orders | Symbol      : BTCUSDT
+2026-07-01 14:51:13 | INFO     | bot.orders | Side        : BUY
+2026-07-01 14:51:13 | INFO     | bot.orders | Order Type  : MARKET
+2026-07-01 14:51:13 | INFO     | bot.orders | Quantity    : 0.001
+2026-07-01 14:51:14 | ERROR    | bot.orders | Binance API Error
+Traceback (most recent call last):
+  File "D:\trading_bot\bot\orders.py", line 79, in place_order
+    response = self.client.futures_create_order(**params)
+  File "D:\trading_bot\venv\Lib\site-packages\binance\client.py", line 7948, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+          ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\trading_bot\venv\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\trading_bot\venv\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+          ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\trading_bot\venv\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-01 14:57:50 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 14:57:50 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 14:57:50 | INFO     | bot.orders | ============================================================
+2026-07-01 14:57:50 | INFO     | bot.orders | NEW ORDER REQUEST
+2026-07-01 14:57:50 | INFO     | bot.orders | Symbol      : BTCUSDT
+2026-07-01 14:57:50 | INFO     | bot.orders | Side        : BUY
+2026-07-01 14:57:50 | INFO     | bot.orders | Order Type  : MARKET
+2026-07-01 14:57:50 | INFO     | bot.orders | Quantity    : 0.001
+2026-07-01 14:57:51 | INFO     | bot.orders | ORDER SUCCESSFULLY PLACED
+2026-07-01 14:57:51 | INFO     | bot.orders | Order ID    : 18203069039
+2026-07-01 14:57:51 | INFO     | bot.orders | Status      : NEW
+2026-07-01 14:57:51 | INFO     | bot.orders | ============================================================
+2026-07-01 14:59:28 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 14:59:29 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 14:59:29 | INFO     | bot.orders | ============================================================
+2026-07-01 14:59:29 | INFO     | bot.orders | NEW ORDER REQUEST
+2026-07-01 14:59:29 | INFO     | bot.orders | Symbol      : BTCUSDT
+2026-07-01 14:59:29 | INFO     | bot.orders | Side        : BUY
+2026-07-01 14:59:29 | INFO     | bot.orders | Order Type  : MARKET
+2026-07-01 14:59:29 | INFO     | bot.orders | Quantity    : 0.001
+2026-07-01 14:59:29 | INFO     | bot.orders | ORDER SUCCESSFULLY PLACED
+2026-07-01 14:59:29 | INFO     | bot.orders | Order ID    : 18203332885
+2026-07-01 14:59:29 | INFO     | bot.orders | Status      : NEW
+2026-07-01 14:59:29 | INFO     | bot.orders | ============================================================
+2026-07-01 15:01:16 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 15:01:17 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 15:01:17 | INFO     | bot.orders | ============================================================
+2026-07-01 15:01:17 | INFO     | bot.orders | NEW ORDER REQUEST
+2026-07-01 15:01:17 | INFO     | bot.orders | Symbol      : BTCUSDT
+2026-07-01 15:01:17 | INFO     | bot.orders | Side        : SELL
+2026-07-01 15:01:17 | INFO     | bot.orders | Order Type  : LIMIT
+2026-07-01 15:01:17 | INFO     | bot.orders | Quantity    : 0.001
+2026-07-01 15:01:17 | INFO     | bot.orders | Price       : 150000
+2026-07-01 15:01:18 | INFO     | bot.orders | ORDER SUCCESSFULLY PLACED
+2026-07-01 15:01:18 | INFO     | bot.orders | Order ID    : 18203626207
+2026-07-01 15:01:18 | INFO     | bot.orders | Status      : NEW
+2026-07-01 15:01:18 | INFO     | bot.orders | ============================================================
+2026-07-01 15:03:27 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 15:03:28 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 15:03:28 | INFO     | bot.orders | ============================================================
+2026-07-01 15:03:28 | INFO     | bot.orders | NEW ORDER REQUEST
+2026-07-01 15:03:28 | INFO     | bot.orders | Symbol      : BTCUSDT
+2026-07-01 15:03:28 | INFO     | bot.orders | Side        : SELL
+2026-07-01 15:03:28 | INFO     | bot.orders | Order Type  : LIMIT
+2026-07-01 15:03:28 | INFO     | bot.orders | Quantity    : 0.001
+2026-07-01 15:03:28 | INFO     | bot.orders | Price       : 150000.0
+2026-07-01 15:03:28 | INFO     | bot.orders | ORDER SUCCESSFULLY PLACED
+2026-07-01 15:03:28 | INFO     | bot.orders | Order ID    : 18204018080
+2026-07-01 15:03:28 | INFO     | bot.orders | Status      : NEW
+2026-07-01 15:03:28 | INFO     | bot.orders | ============================================================
+2026-07-01 15:06:38 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 15:06:38 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 15:06:38 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:06:38 | INFO     | bot.orders | ORDER REQUEST
+2026-07-01 15:06:38 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:06:38 | INFO     | bot.orders | Symbol         : BTCUSDT
+2026-07-01 15:06:38 | INFO     | bot.orders | Side           : BUY
+2026-07-01 15:06:38 | INFO     | bot.orders | Order Type     : MARKET
+2026-07-01 15:06:38 | INFO     | bot.orders | Quantity       : 0.001
+2026-07-01 15:06:38 | INFO     | bot.orders | Price          : MARKET
+2026-07-01 15:06:38 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:06:38 | INFO     | bot.orders | Submitting order to Binance Futures Testnet...
+2026-07-01 15:06:39 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:06:39 | INFO     | bot.orders | ORDER RESPONSE
+2026-07-01 15:06:39 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:06:39 | INFO     | bot.orders | Order ID       : 18204625934
+2026-07-01 15:06:39 | INFO     | bot.orders | Status         : NEW
+2026-07-01 15:06:39 | INFO     | bot.orders | Executed Qty   : 0.0000
+2026-07-01 15:06:39 | INFO     | bot.orders | Average Price  : N/A
+2026-07-01 15:06:39 | INFO     | bot.orders | Execution Time : 0.722 seconds
+2026-07-01 15:06:39 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:06:51 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 15:06:51 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 15:06:51 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:06:51 | INFO     | bot.orders | ORDER REQUEST
+2026-07-01 15:06:51 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:06:51 | INFO     | bot.orders | Symbol         : BTCUSDT
+2026-07-01 15:06:51 | INFO     | bot.orders | Side           : SELL
+2026-07-01 15:06:51 | INFO     | bot.orders | Order Type     : LIMIT
+2026-07-01 15:06:51 | INFO     | bot.orders | Quantity       : 0.001
+2026-07-01 15:06:51 | INFO     | bot.orders | Price          : 150000.0
+2026-07-01 15:06:51 | INFO     | bot.orders | Time In Force  : GTC
+2026-07-01 15:06:51 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:06:51 | INFO     | bot.orders | Submitting order to Binance Futures Testnet...
+2026-07-01 15:06:52 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:06:52 | INFO     | bot.orders | ORDER RESPONSE
+2026-07-01 15:06:52 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:06:52 | INFO     | bot.orders | Order ID       : 18204665622
+2026-07-01 15:06:52 | INFO     | bot.orders | Status         : NEW
+2026-07-01 15:06:52 | INFO     | bot.orders | Executed Qty   : 0.0000
+2026-07-01 15:06:52 | INFO     | bot.orders | Average Price  : N/A
+2026-07-01 15:06:52 | INFO     | bot.orders | Execution Time : 0.461 seconds
+2026-07-01 15:06:52 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:15:22 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 15:15:23 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 15:15:23 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:15:23 | INFO     | bot.orders | ORDER REQUEST
+2026-07-01 15:15:23 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:15:23 | INFO     | bot.orders | Symbol         : BTCUSDT
+2026-07-01 15:15:23 | INFO     | bot.orders | Side           : BUY
+2026-07-01 15:15:23 | INFO     | bot.orders | Order Type     : MARKET
+2026-07-01 15:15:23 | INFO     | bot.orders | Quantity       : 0.001
+2026-07-01 15:15:23 | INFO     | bot.orders | Price          : MARKET
+2026-07-01 15:15:23 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:15:23 | INFO     | bot.orders | Submitting order to Binance Futures Testnet...
+2026-07-01 15:15:23 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:15:23 | INFO     | bot.orders | ORDER RESPONSE
+2026-07-01 15:15:23 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:15:23 | INFO     | bot.orders | Order ID       : 18206108092
+2026-07-01 15:15:23 | INFO     | bot.orders | Status         : NEW
+2026-07-01 15:15:23 | INFO     | bot.orders | Executed Qty   : 0.0000
+2026-07-01 15:15:23 | INFO     | bot.orders | Average Price  : N/A
+2026-07-01 15:15:23 | INFO     | bot.orders | Execution Time : 0.485 seconds
+2026-07-01 15:15:23 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:15:30 | INFO     | bot.client | Initializing Binance Futures Testnet client.
+2026-07-01 15:15:31 | INFO     | bot.client | Binance client initialized successfully.
+2026-07-01 15:15:31 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:15:31 | INFO     | bot.orders | ORDER REQUEST
+2026-07-01 15:15:31 | INFO     | bot.orders | ================================================================================
+2026-07-01 15:15:31 | INFO     | bot.orders | Symbol         : BTCUSDT
+2026-07-01 15:15:31 | INFO     | bot.orders | Side           : SELL
+2026-07-01 15:15:31 | INFO     | bot.orders | Order Type     : LIMIT
+2026-07-01 15:15:31 | INFO     | bot.orders | Quantity       : 0.001
+2026-07-01 15:15:31 | INFO     | bot.orders | Price          : 150000.0
+2026-07-01 15:15:31 | INFO     | bot.orders | Time In Force  : GTC
+2026-07-01 15:15:31 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:15:31 | INFO     | bot.orders | Submitting order to Binance Futures Testnet...
+2026-07-01 15:15:32 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:15:32 | INFO     | bot.orders | ORDER RESPONSE
+2026-07-01 15:15:32 | INFO     | bot.orders | --------------------------------------------------------------------------------
+2026-07-01 15:15:32 | INFO     | bot.orders | Order ID       : 18206143348
+2026-07-01 15:15:32 | INFO     | bot.orders | Status         : NEW
+2026-07-01 15:15:32 | INFO     | bot.orders | Executed Qty   : 0.0000
+2026-07-01 15:15:32 | INFO     | bot.orders | Average Price  : N/A
+2026-07-01 15:15:32 | INFO     | bot.orders | Execution Time : 0.719 seconds
+2026-07-01 15:15:32 | INFO     | bot.orders | ================================================================================
